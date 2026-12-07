@@ -27,11 +27,12 @@ const experienceItems: Record<string, ExperienceItem> = {
         link: "https://pratic.tdtruong.com/",
         image: "/pratic.png",
         description: [
-            "Founded and built Pratic', a SaaS booking and practice-management platform for independent paramedical practitioners in Luxembourg, owning product, architecture and delivery end to end.",
-            "Ran product demos with practitioners, turned their feedback into a prioritized roadmap, and designed the business model (free trial, then a flat monthly subscription with no transaction fees).",
-            "Built the backend in Rust (Actix, Diesel, PostgreSQL/PostGIS) and the frontend in Vue 3 with TypeScript, deployed on Railway and Supabase with Sentry monitoring.",
-            "Integrated Stripe Connect (in-practice QR checkout paid directly to the practitioner) and Stripe Billing subscriptions driven by webhooks, plus Firebase authentication with Google login.",
-            "Shipped an asynchronous email pipeline (RabbitMQ, Resend, Tera) for booking confirmations and automatic 24h reminders to reduce no-shows."
+            "Founded Pratic', a SaaS practice-management platform for independent healthcare practitioners in Luxembourg, taking it from customer need to market launch.",
+            "Identified the need with a paramedical practitioner who became the first user, ran product demos and fed field feedback back into the product.",
+            "Led market research and competitive analysis (Doctena, PhysioPro, Logicare) to define positioning, the priority target and pricing.",
+            "Translated regulatory constraints into specifications: compliant invoicing (Luxembourg VAT, mandatory mentions), 10-year legal archiving and GDPR.",
+            "Negotiated a distribution partnership, weighing a referral agreement against an equity stake.",
+            "Designed and shipped the platform solo: online booking, patient records, invoicing and Stripe payments (Rust, Vue.js, PostgreSQL, Railway)."
         ]
     },
     IGBMC: {
