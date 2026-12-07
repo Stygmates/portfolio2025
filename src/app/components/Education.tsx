@@ -4,14 +4,14 @@ import { motion } from "framer-motion";
 import { useState } from "react";
 
 export default function Education(){
-    return (<div id="education" className="flex flex-col items-center justify-center mt-32 md:mt-64 h-full">
+    return (<div id="education" className="flex flex-col items-center justify-center mt-24 md:mt-32 px-4 scroll-mt-16">
         <div className="text-5xl font-bold">Education</div>
         <EducationTabs/>
         </div>);
 }
 
 const educationItems = {
-    PMMOOC:{
+    MOOC: {
         jobTitle: "Project Management MOOC",
         duration: "Mai 2020",
         description: [
@@ -38,7 +38,7 @@ function EducationTabs() {
     }
   
     return (
-      <div className="w-full max-w-3xl mx-auto h-80 mt-8">
+      <div className="w-full max-w-3xl mx-auto min-h-48 mt-8">
         <div className="flex space-x-4 border-b mb-4">
           {Object.keys(educationItems).map((key) => (
             <button

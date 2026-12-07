@@ -10,7 +10,7 @@ const technologies = [
 
 export default function TechStack() {
     return (
-        <div id="techstack" className="flex flex-col items-center justify-center mt-64 md:mt-128 lg:mt-192 h-full">
+        <div id="techstack" className="flex flex-col items-center justify-center mt-8 px-4 scroll-mt-16">
             <h1 className="text-5xl font-bold text-center">My current Tech Stack</h1>
             <div className="flex flex-wrap gap-4 mt-8 justify-center items-center">
                 {technologies.map((tech) => (

@@ -6,7 +6,7 @@ import Image from "next/image";
 import LinkIcon from '@mui/icons-material/Link';
 
 export default function Experience(){
-    return (<div id="experience" className="flex flex-col items-center justify-center mt-32 md:mt-64 h-full">
+    return (<div id="experience" className="flex flex-col items-center justify-center mt-24 md:mt-32 px-4 scroll-mt-16">
         <div className="text-5xl font-bold">Experience</div>
         <ExperienceTabs/>
         </div>);
@@ -34,7 +34,7 @@ const experienceItems: Record<string, ExperienceItem> = {
             "Shipped an asynchronous email pipeline (RabbitMQ, Resend, Tera) for booking confirmations and automatic 24h reminders to reduce no-shows."
         ]
     },
-    IGBMC2021:{
+    IGBMC: {
         jobTitle: "Software developer",
         duration: "September 2021 - June 2025",
         description: [
@@ -53,7 +53,7 @@ const experienceItems: Record<string, ExperienceItem> = {
             "Added security features to the frontend like CSRF protection or reCAPTCHA."
         ]
     },
-    IGBMCSummer:{
+    "IGBMC Internships": {
         jobTitle: "Continuous Integration Intern",
         duration: "Summer 2017 and Summer 2018",
         description: [

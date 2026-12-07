@@ -46,7 +46,7 @@ const projects = [
 
 export default function Projects() {
     return (
-        <div id="projects" className="flex flex-col items-center mt-64 mb-32">
+        <div id="projects" className="flex flex-col items-center mt-24 md:mt-32 mb-32 px-4 scroll-mt-16">
             <div className="text-5xl font-bold mb-8">Projects</div>
             <div className="flex flex-wrap gap-6 justify-center">
                 {projects.map((project, index) => (
