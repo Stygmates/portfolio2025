@@ -13,7 +13,7 @@ export default function Experience(){
 const experienceItems = {
     IGBMC2021:{
         jobTitle: "Software developer",
-        duration: "September 2021 - Present",
+        duration: "September 2021 - June 2025",
         description: [
             "Lead the development of two fullstack applications for biological data management, integrating unit tests, containerization, and CI/CD.",
             "Coordinated UI design with a web agency, writing a functional specification and delivering a Figma prototype.",
