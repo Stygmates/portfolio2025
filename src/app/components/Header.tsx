@@ -1,6 +1,7 @@
 import EmailIcon from '@mui/icons-material/Email';
 import LinkedInIcon from '@mui/icons-material/LinkedIn';
 import GitHubIcon from '@mui/icons-material/GitHub';
+import CvMenu from './CvMenu';
 
 
 export default function Header() {
@@ -18,6 +19,7 @@ export default function Header() {
                     </ul>
                 </div>
                 <ul className="flex gap-4 items-center">
+                    <li><CvMenu /></li>
                     <li><a href="mailto:admin@tdtruong.com"><EmailIcon sx={{ color: 'white' }}/></a></li>
                     <li><a href="https://www.linkedin.com/in/tan-dat-truong/"><LinkedInIcon sx={{ color: 'white' }} /></a></li>
                     <li><a href="https://github.com/stygmates/"><GitHubIcon sx={{ color: 'white' }}/></a></li>
