@@ -36,7 +36,7 @@ const experienceItems: Record<string, ExperienceItem> = {
     },
     IGBMC: {
         jobTitle: "Software developer",
-        duration: "September 2021 - June 2025",
+        duration: "September 2021 - May 2025",
         description: [
             "Lead the development of two fullstack applications for biological data management, integrating unit tests, containerization, and CI/CD.",
             "Coordinated UI design with a web agency, writing a functional specification and delivering a Figma prototype.",
@@ -49,7 +49,7 @@ const experienceItems: Record<string, ExperienceItem> = {
         jobTitle: "Software Engineer consultant working for Euro Information Presse",
         duration: "September 2019 - July 2021",
         description: [
-            "Maintained and added new features such as Android/IOS In-App subscriptions to the user profiles and the orders of the Ebra Group's news websites such as \"Les Dernières Nouvelles d'Alsace\" or \"Le Progrès\" resulting in 1200 In-App subscriptions in the first 2 months.",
+            "Maintained and added new features such as Android/IOS In-App subscriptions to the user profiles and the orders of the Ebra Group's news websites such as \"Les Dernières Nouvelles d'Alsace\" or \"Le Progrès\" resulting in over 1,000 In-App subscriptions in the first month.",
             "Added security features to the frontend like CSRF protection or reCAPTCHA."
         ]
     },

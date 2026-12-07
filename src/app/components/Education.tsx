@@ -13,19 +13,19 @@ export default function Education(){
 const educationItems = {
     MOOC: {
         jobTitle: "Project Management MOOC",
-        duration: "Mai 2020",
+        duration: "May 2020",
         description: [
             "MOOC presenting the different concepts involved in the management of a project, such as the stakeholders, the risks and the opportunities that arise when managing a project"
         ]
     },
     Master: {
         jobTitle: "Master degree in Computer Sciences",
-        duration: "September 2019 - July 2021",
+        duration: "2017 - 2019",
         description: "Master's degree specialized in Image Processing"
     },
     Bachelor:{
         jobTitle: "Bachelor's degree in Computer Sciences",
-        duration: "2012-2016",
+        duration: "2012 - 2016",
         description: "General Computer Science degree with a focus on software development and algorithms"
     },
 }
