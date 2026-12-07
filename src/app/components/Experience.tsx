@@ -2,6 +2,8 @@
 
 import { motion } from "framer-motion";
 import { useState } from "react";
+import Image from "next/image";
+import LinkIcon from '@mui/icons-material/Link';
 
 export default function Experience(){
     return (<div id="experience" className="flex flex-col items-center justify-center mt-32 md:mt-64 h-full">
@@ -10,7 +12,28 @@ export default function Experience(){
         </div>);
 }
 
-const experienceItems = {
+type ExperienceItem = {
+    jobTitle: string;
+    duration: string;
+    description: string[];
+    link?: string;
+    image?: string;
+};
+
+const experienceItems: Record<string, ExperienceItem> = {
+    Pratic: {
+        jobTitle: "Founder & Software Engineer at Pratic'",
+        duration: "2025 - 2026",
+        link: "https://pratic.tdtruong.com/",
+        image: "/pratic.png",
+        description: [
+            "Founded and built Pratic', a SaaS booking and practice-management platform for independent paramedical practitioners in Luxembourg, owning product, architecture and delivery end to end.",
+            "Ran product demos with practitioners, turned their feedback into a prioritized roadmap, and designed the business model (free trial, then a flat monthly subscription with no transaction fees).",
+            "Built the backend in Rust (Actix, Diesel, PostgreSQL/PostGIS) and the frontend in Vue 3 with TypeScript, deployed on Railway and Supabase with Sentry monitoring.",
+            "Integrated Stripe Connect (in-practice QR checkout paid directly to the practitioner) and Stripe Billing subscriptions driven by webhooks, plus Firebase authentication with Google login.",
+            "Shipped an asynchronous email pipeline (RabbitMQ, Resend, Tera) for booking confirmations and automatic 24h reminders to reduce no-shows."
+        ]
+    },
     IGBMC2021:{
         jobTitle: "Software developer",
         duration: "September 2021 - June 2025",
@@ -41,14 +64,14 @@ const experienceItems = {
 }
 
 function ExperienceTabs() {
-    const [activeTab, setActiveTab] = useState<keyof typeof experienceItems>("IGBMC2021")
+    const [activeTab, setActiveTab] = useState<string>("Pratic")
   
     const handleTabClick = (tab: keyof typeof experienceItems) => {
       setActiveTab(tab)
     }
   
     return (
-      <div className="w-full max-w-3xl mx-auto mt-8 h-200 md:h-100">
+      <div className="w-full max-w-3xl mx-auto mt-8 min-h-200 md:min-h-100">
         <div className="flex space-x-4 border-b mb-4">
           {Object.keys(experienceItems).map((key) => (
             <button
@@ -68,11 +91,21 @@ function ExperienceTabs() {
         <div className="mx-8">
           <h3 className="text-xl font-semibold">{experienceItems[activeTab].jobTitle}</h3>
           <p className="text-sm text-gray-500 mb-4">{experienceItems[activeTab].duration}</p>
+          {experienceItems[activeTab].link && (
+            <a href={experienceItems[activeTab].link} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-blue-400 hover:brightness-125 mb-4">
+              <LinkIcon fontSize="small" /> {experienceItems[activeTab].link.replace(/^https?:\/\//, "").replace(/\/$/, "")}
+            </a>
+          )}
           <motion.ul key={activeTab} initial={{opacity: 0}} animate={{opacity: 1}} transition={{duration: 1}} className="list-disc pl-5 space-y-2">
             {experienceItems[activeTab].description.map((desc, index) => (
               <li key={index}>{desc}</li>
             ))}
           </motion.ul>
+          {experienceItems[activeTab].image && (
+            <motion.a key={`${activeTab}-image`} href={experienceItems[activeTab].link} target="_blank" rel="noopener noreferrer" initial={{opacity: 0}} animate={{opacity: 1}} transition={{duration: 1}} className="block mt-6">
+              <Image src={experienceItems[activeTab].image} alt={`Preview of ${activeTab}`} width={1440} height={900} className="rounded-md border border-gray-700 hover:border-blue-400 transition-colors" />
+            </motion.a>
+          )}
         </div>
       </div>
     )
