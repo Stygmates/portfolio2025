@@ -3,6 +3,7 @@
 import Image from "next/image";
 import EmailIcon from '@mui/icons-material/Email';
 import ArrowDownwardIcon from '@mui/icons-material/ArrowDownward';
+import DescriptionIcon from '@mui/icons-material/Description';
 import { AnimatePresence, motion } from "framer-motion";
 import { useEffect, useState } from "react";
 
@@ -37,6 +38,11 @@ export default function AboutMe() {
         <div className="flex flex-wrap justify-center gap-4 mt-4">
             <a href="mailto:admin@tdtruong.com" className="flex items-center gap-2 rounded-md px-5 py-3 font-bold bg-blue-400 text-gray-950 hover:brightness-110"><EmailIcon fontSize="small" /> Say hi!</a>
             <a href="#experience" className="flex items-center gap-2 border border-solid border-blue-400 rounded-md px-5 py-3 font-bold text-blue-400 hover:brightness-125"><ArrowDownwardIcon fontSize="small" /> See my work</a>
+            <div className="flex items-stretch border border-solid border-blue-400 rounded-md font-bold text-blue-400 overflow-hidden">
+                <span className="flex items-center gap-2 pl-5 pr-3 py-3"><DescriptionIcon fontSize="small" /> CV</span>
+                <a href="/cv-tan-dat-truong-en.pdf" target="_blank" rel="noopener noreferrer" aria-label="Download CV in English" className="flex items-center px-3 border-l border-blue-400 hover:bg-blue-400 hover:text-gray-950 transition-colors">EN</a>
+                <a href="/cv-tan-dat-truong-fr.pdf" target="_blank" rel="noopener noreferrer" aria-label="Télécharger le CV en français" className="flex items-center px-3 border-l border-blue-400 hover:bg-blue-400 hover:text-gray-950 transition-colors">FR</a>
+            </div>
         </div>
     </motion.div>)
 }
